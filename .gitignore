@@ -1,0 +1,15 @@
+# Build folders
+bin/
+obj/
+
+# IDE and User-specific settings
+.vs/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Operating System Files
+.DS_Store
+Thumbs.db
